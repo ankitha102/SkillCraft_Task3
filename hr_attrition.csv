@@ -1,0 +1,16 @@
+EmployeeID,AgeGroup,Department,Attrition,JobSatisfaction
+1,20-30,IT,Yes,Low
+2,20-30,HR,No,High
+3,30-40,Finance,Yes,Medium
+4,20-30,IT,No,High
+5,40-50,Sales,Yes,Low
+6,30-40,HR,No,High
+7,20-30,Sales,Yes,Medium
+8,40-50,Finance,No,High
+9,30-40,IT,Yes,Low
+10,20-30,HR,No,High
+11,40-50,Sales,Yes,Low
+12,30-40,IT,No,Medium
+13,20-30,Finance,Yes,Low
+14,40-50,HR,No,High
+15,30-40,Sales,Yes,Medium
